@@ -11,8 +11,9 @@ Download `Matrixmon.exe` from the **Releases** section on the right of this page
 ## CONTROLS
 Arrow keys control your movement. Pressing ENTER shows you your current party, and allows you to save and exit the game.
 
-To make a new elementary matrix, just click on the Attack button, edit the identity matrix, and press 'Perform'.
+To make a new elementary matrix, just click on the Attack button, edit the identity matrix, and press 'Perform'.  
 
+---
 Anyway, Have Fun!
 
 A Game by-  
